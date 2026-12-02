@@ -19,7 +19,7 @@ generated from the server's OpenAPI schema.
 
 Before running this application, make sure you have the following installed:
 
-- **Node.js** (version 16.0 or higher)
+- **Node.js** (version 18 or higher)
 - **npm** (version 7.0 or higher) or **yarn**
 - **Git** (for cloning the repository)
 
@@ -34,13 +34,14 @@ git --version
 
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
-cd "Finance Tracking Application (1)"
+git clone https://github.com/vidus-dev/sthira.git
+cd sthira
 ```
 
 ### 2. Install dependencies
 ```bash
-npm install
+npm install          # from the repo root, installs all workspaces
+cd apps/web          # the scripts below run from here
 ```
 
 This will install all the required packages including:
@@ -99,8 +100,7 @@ This will check your code for linting errors and warnings.
 ## Project Structure
 
 ```
-Finance Tracking Application (1)/
-├── public/                 # Static assets
+apps/web/
 ├── src/
 │   ├── app/               # Main application components
 │   │   ├── routes/        # Page components
@@ -179,9 +179,10 @@ If you encounter dependency issues:
 # Clear npm cache
 npm cache clean --force
 
-# Delete node_modules and reinstall
-rm -rf node_modules package-lock.json
-npm install
+# Delete node_modules and reinstall, from the repo root.
+# Keep the lockfiles: npm ci and the Docker build install from them.
+rm -rf node_modules apps/*/node_modules
+npm ci
 ```
 
 #### 3. TypeScript errors
@@ -240,7 +241,7 @@ The application supports:
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the [Apache License 2.0](../../LICENSE).
 
 ## Support
 
