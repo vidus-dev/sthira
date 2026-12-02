@@ -35,6 +35,7 @@ the app refuses to start with a weak or placeholder `SECRET_KEY`.
 
 ```bash
 npm install          # installs all workspaces from the repo root
+cp apps/web/.env.example apps/web/.env   # points the dev server at the API
 npm run web          # Vite dev server (http://127.0.0.1:5173)
 ```
 

@@ -89,7 +89,8 @@ poetry run uvicorn app.main:app --reload
 
 ```bash
 npm install
-npm run web                           # dev server
+cp apps/web/.env.example apps/web/.env   # API at http://127.0.0.1:8000
+npm run web                           # dev server on http://127.0.0.1:5173
 npm run web:build                     # production build
 ```
 
