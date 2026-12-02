@@ -15,7 +15,7 @@ logs: ## Tail stack logs
 	docker compose logs -f
 
 migrate: ## Apply database migrations
-	docker compose run --rm api poetry run alembic upgrade head
+	docker compose run --rm api alembic upgrade head
 
 api: ## Run the API locally with reload
 	cd apps/api && poetry run uvicorn app.main:app --reload

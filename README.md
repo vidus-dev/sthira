@@ -69,7 +69,7 @@ for the full picture and the [ADRs](./docs/adr/) for specific decisions.
 
 ```bash
 docker compose up --build            # Postgres + API + web
-docker compose run --rm api poetry run alembic upgrade head   # first run: apply schema
+docker compose run --rm api alembic upgrade head   # first run: apply schema
 ```
 
 Then open <http://localhost:8080> (nginx serves the web app and proxies `/v1` to the API).

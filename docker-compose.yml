@@ -2,7 +2,7 @@
 # Open http://localhost:8080 after `docker compose up --build`.
 #
 # Before first run (or after pulling new migrations), apply DB schema from the host:
-#   docker compose run --rm api poetry run alembic upgrade head
+#   docker compose run --rm api alembic upgrade head
 #
 # Optional: SECRET_KEY=... docker compose up --build
 

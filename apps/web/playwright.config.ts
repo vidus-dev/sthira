@@ -6,7 +6,7 @@ import { defineConfig, devices } from "@playwright/test";
  *
  * Local:
  *   docker compose up --build -d
- *   docker compose run --rm api poetry run alembic upgrade head
+ *   docker compose run --rm api alembic upgrade head
  *   npm run test:e2e -w finance-tracking-app
  *
  * Override the target with E2E_BASE_URL.

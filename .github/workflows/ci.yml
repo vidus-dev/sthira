@@ -118,7 +118,7 @@ jobs:
       - name: Boot full stack
         run: docker compose -f docker-compose.yml up --build -d
       - name: Apply database migrations
-        run: docker compose run --rm api poetry run alembic upgrade head
+        run: docker compose run --rm api alembic upgrade head
       - name: Wait for web to be reachable
         run: |
           for i in $(seq 1 30); do

@@ -12,7 +12,7 @@ How to get the stack running locally and work on it day to day.
 
 ```bash
 docker compose up --build
-docker compose run --rm api poetry run alembic upgrade head   # first run only
+docker compose run --rm api alembic upgrade head   # first run only
 ```
 
 Open <http://localhost:8080>. nginx serves the web app and proxies `/v1` to the API.

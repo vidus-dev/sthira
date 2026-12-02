@@ -470,11 +470,10 @@ screens (Home, Add expense, Monthly plan, Insights).
 
 ## 11. Known issues, limitations, tech debt
 - **Branch not merged**; no PR. CI never run on it.
-- Pre-existing: `README.md`, `docs/development.md`, `docs/deployment.md`, the `Makefile`
+- ~~Pre-existing: `README.md`, `docs/development.md`, `docs/deployment.md`, the `Makefile`
   and the CI e2e job run `docker compose run --rm api poetry run alembic upgrade head`, but
-  the API image's runtime stage has **no poetry** (only the copied `.venv`). Use
-  `docker compose run --rm api alembic upgrade head` or `RUN_MIGRATIONS_ON_START=true`.
-  Not fixed.
+  the API image's runtime stage has **no poetry** (only the copied `.venv`).~~ Fixed
+  2 Dec 2026: they all run `docker compose run --rm api alembic upgrade head` now.
 - Pre-existing: `apps/api/scripts/check_postgres.py` fails ruff (E402/I001); outside the
   linted paths.
 - Top-level `README.md` and `docs/architecture.md` still describe the older generic

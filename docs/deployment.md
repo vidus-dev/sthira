@@ -7,7 +7,7 @@ up on one host:
 
 ```bash
 docker compose up --build
-docker compose run --rm api poetry run alembic upgrade head
+docker compose run --rm api alembic upgrade head
 ```
 
 ## Kubernetes
