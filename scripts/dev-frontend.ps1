@@ -4,5 +4,5 @@ Set-Location (Join-Path $repoRoot "apps/web")
 if (-not (Test-Path ".env")) {
   Write-Host "Warning: apps/web/.env missing. Copy apps/web/.env.example to .env" -ForegroundColor Yellow
 }
-Write-Host "Starting Vite - open http://localhost:5173 (API: VITE_API_BASE_URL from .env)" -ForegroundColor Cyan
+Write-Host "Starting Vite - open http://127.0.0.1:5173 (API: VITE_API_BASE_URL from .env)" -ForegroundColor Cyan
 npm run dev

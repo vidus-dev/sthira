@@ -17,4 +17,11 @@ export default defineConfig({
       "@app": path.resolve(__dirname, "./src/app"),
     },
   },
+  // Serve on the same host as VITE_API_BASE_URL (127.0.0.1) so the session
+  // cookie isn't dropped as cross-site. Fixed port because CORS only allows 5173.
+  server: {
+    host: "127.0.0.1",
+    port: 5173,
+    strictPort: true,
+  },
 })

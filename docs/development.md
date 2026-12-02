@@ -35,8 +35,11 @@ the app refuses to start with a weak or placeholder `SECRET_KEY`.
 
 ```bash
 npm install          # installs all workspaces from the repo root
-npm run web          # Vite dev server (http://localhost:5173)
+npm run web          # Vite dev server (http://127.0.0.1:5173)
 ```
+
+Open it on `127.0.0.1`, not `localhost`. The API runs on `127.0.0.1:8000` and the
+session cookie is only sent when the page and the API use the same host.
 
 ### Mobile
 

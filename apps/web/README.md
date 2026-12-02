@@ -69,8 +69,7 @@ This command will:
 - Open the application in your default browser
 
 The application will be available at:
-- **Local**: http://localhost:5173
-- **Network**: Available on your local network
+- **Local**: http://127.0.0.1:5173
 
 ### Build for Production
 ```bash
