@@ -14,7 +14,7 @@ test("register a new user and land in the app", async ({ page }) => {
 
   await page.getByLabel("Email").fill(email);
   await page.getByLabel(/Password/).fill(password);
-  await page.getByRole("button", { name: /create account/i }).click();
+  await page.getByRole("button", { name: /register/i }).click();
 
   // Redirects into the protected app on success.
   await expect(page).toHaveURL(/\/app\/dashboard/, { timeout: 15_000 });
