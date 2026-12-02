@@ -55,6 +55,7 @@ npm run mobile       # Expo dev server
 | `npm run docker:up` / `docker:down` / `docker:logs` | Manage the Compose stack |
 | `npm run dev:api` | Start the API with reload on `127.0.0.1:8000` |
 | `npm run dev:web` | Start the Vite dev server on `127.0.0.1:5173` |
+| `npm run dev:migrate` | Apply migrations to the database in `DATABASE_URL` |
 | `npm run check:postgres` | Verify Postgres is reachable with `DATABASE_URL` |
 
 Or use the [`Makefile`](../Makefile): `make dev`, `make test`, `make lint`.
