@@ -5,12 +5,12 @@ import { Progress } from "@components/ui/progress";
 import { Badge } from "@components/ui/badge";
 import { Button } from "@components/ui/button";
 import { XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell, Area, AreaChart } from 'recharts';
-import { 
-  TrendingUp, 
-  TrendingDown, 
-  Wallet, 
-  CreditCard, 
-  Target, 
+import {
+  TrendingUp,
+  TrendingDown,
+  Wallet,
+  CreditCard,
+  Target,
   DollarSign,
   Plus,
   Eye,
@@ -66,20 +66,20 @@ const FloatingCard = ({ children, delay = 0 }: { children: React.ReactNode, dela
   return (
     <motion.div
       initial={{ opacity: 0, y: 60, scale: 0.8 }}
-      animate={{ 
-        opacity: 1, 
-        y: 0, 
+      animate={{
+        opacity: 1,
+        y: 0,
         scale: 1,
-        transition: { 
-          duration: 0.8, 
+        transition: {
+          duration: 0.8,
           delay,
           ease: [0.16, 1, 0.3, 1],
           type: "spring",
           stiffness: 100
         }
       }}
-      whileHover={{ 
-        y: -8, 
+      whileHover={{
+        y: -8,
         scale: 1.02,
         transition: { duration: 0.2 }
       }}
@@ -92,7 +92,7 @@ const FloatingCard = ({ children, delay = 0 }: { children: React.ReactNode, dela
 
 export function Dashboard() {
   const [showBalances, setShowBalances] = useState(true);
-  
+
   const totalIncome = 5100;
   const totalExpenses = 3900;
   const totalBalance = 12450;
@@ -101,14 +101,14 @@ export function Dashboard() {
   return (
     <div className="space-y-6">
       {/* Welcome Header */}
-      <motion.div 
+      <motion.div
         className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
         <div>
-          <motion.h1 
+          <motion.h1
             className="text-2xl"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -116,7 +116,7 @@ export function Dashboard() {
           >
             Welcome back, John! 👋
           </motion.h1>
-          <motion.p 
+          <motion.p
             className="text-muted-foreground"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -125,7 +125,7 @@ export function Dashboard() {
             Here's your financial overview for January 2025
           </motion.p>
         </div>
-        
+
         <div className="flex items-center space-x-3">
           <motion.div
             whileHover={{ scale: 1.05 }}
@@ -154,7 +154,7 @@ export function Dashboard() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-cyan-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(59 130 246 / 0.1), rgb(6 182 212 / 0.1))",
                   "linear-gradient(to bottom right, rgb(6 182 212 / 0.1), rgb(59 130 246 / 0.1))"
@@ -172,7 +172,7 @@ export function Dashboard() {
               </motion.div>
             </CardHeader>
             <CardContent>
-              <motion.div 
+              <motion.div
                 className="text-2xl"
                 whileHover={{ scale: 1.05 }}
               >
@@ -190,7 +190,7 @@ export function Dashboard() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-green-500/10 to-emerald-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(34 197 94 / 0.1), rgb(16 185 129 / 0.1))",
                   "linear-gradient(to bottom right, rgb(16 185 129 / 0.1), rgb(34 197 94 / 0.1))"
@@ -208,7 +208,7 @@ export function Dashboard() {
               </motion.div>
             </CardHeader>
             <CardContent>
-              <motion.div 
+              <motion.div
                 className="text-2xl"
                 whileHover={{ scale: 1.05 }}
               >
@@ -226,7 +226,7 @@ export function Dashboard() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-red-500/10 to-pink-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(239 68 68 / 0.1), rgb(236 72 153 / 0.1))",
                   "linear-gradient(to bottom right, rgb(236 72 153 / 0.1), rgb(239 68 68 / 0.1))"
@@ -244,7 +244,7 @@ export function Dashboard() {
               </motion.div>
             </CardHeader>
             <CardContent>
-              <motion.div 
+              <motion.div
                 className="text-2xl"
                 whileHover={{ scale: 1.05 }}
               >
@@ -262,7 +262,7 @@ export function Dashboard() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(168 85 247 / 0.1), rgb(99 102 241 / 0.1))",
                   "linear-gradient(to bottom right, rgb(99 102 241 / 0.1), rgb(168 85 247 / 0.1))"
@@ -280,7 +280,7 @@ export function Dashboard() {
               </motion.div>
             </CardHeader>
             <CardContent>
-              <motion.div 
+              <motion.div
                 className="text-2xl"
                 whileHover={{ scale: 1.05 }}
               >
@@ -379,8 +379,8 @@ export function Dashboard() {
               </ResponsiveContainer>
               <div className="mt-4 space-y-2">
                 {categoryData.map((item, index) => (
-                  <motion.div 
-                    key={index} 
+                  <motion.div
+                    key={index}
                     className="flex items-center justify-between text-sm"
                     initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
@@ -449,10 +449,10 @@ export function Dashboard() {
                 {budgetProgress.map((budget, index) => {
                   const percentage = (budget.spent / budget.budget) * 100;
                   const isOverBudget = percentage > 100;
-                  
+
                   return (
-                    <motion.div 
-                      key={index} 
+                    <motion.div
+                      key={index}
                       className="space-y-2"
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
@@ -475,8 +475,8 @@ export function Dashboard() {
                           ${budget.spent} / ${budget.budget}
                         </div>
                       </div>
-                      <Progress 
-                        value={Math.min(percentage, 100)} 
+                      <Progress
+                        value={Math.min(percentage, 100)}
                         className={`h-2 ${isOverBudget ? 'bg-destructive/20' : ''}`}
                       />
                       <div className="text-xs text-muted-foreground text-right">
@@ -515,7 +515,7 @@ export function Dashboard() {
                     className="flex items-center justify-between p-2 rounded-lg hover:bg-muted/50 transition-colors"
                   >
                     <div className="flex items-center space-x-3">
-                      <motion.span 
+                      <motion.span
                         className="text-lg"
                         whileHover={{ scale: 1.2 }}
                       >
@@ -547,7 +547,7 @@ export function Dashboard() {
         <Card className="relative overflow-hidden">
           <motion.div
             className="absolute inset-0 bg-gradient-to-r from-purple-500/5 to-pink-500/5"
-            animate={{ 
+            animate={{
               background: [
                 "linear-gradient(to right, rgb(168 85 247 / 0.05), rgb(236 72 153 / 0.05))",
                 "linear-gradient(to right, rgb(236 72 153 / 0.05), rgb(168 85 247 / 0.05))"
@@ -568,7 +568,7 @@ export function Dashboard() {
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <motion.div 
+              <motion.div
                 className="flex items-center space-x-3 p-3 rounded-lg border border-border/50"
                 whileHover={{ scale: 1.02 }}
               >
@@ -578,8 +578,8 @@ export function Dashboard() {
                   <p className="text-xs text-muted-foreground">You saved 23% more this month</p>
                 </div>
               </motion.div>
-              
-              <motion.div 
+
+              <motion.div
                 className="flex items-center space-x-3 p-3 rounded-lg border border-border/50"
                 whileHover={{ scale: 1.02 }}
               >
@@ -589,8 +589,8 @@ export function Dashboard() {
                   <p className="text-xs text-muted-foreground">Shopping budget 80% used</p>
                 </div>
               </motion.div>
-              
-              <motion.div 
+
+              <motion.div
                 className="flex items-center space-x-3 p-3 rounded-lg border border-border/50"
                 whileHover={{ scale: 1.02 }}
               >

@@ -53,7 +53,7 @@ export function ThemeProvider({
 
   useEffect(() => {
     const root = window.document.documentElement;
-    
+
     root.classList.remove("light", "dark");
 
     let resolvedTheme: "light" | "dark";
@@ -75,7 +75,7 @@ export function ThemeProvider({
   // Listen for system theme changes
   useEffect(() => {
     const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-    
+
     const handleChange = () => {
       if (theme === "system") {
         const resolvedTheme = mediaQuery.matches ? "dark" : "light";

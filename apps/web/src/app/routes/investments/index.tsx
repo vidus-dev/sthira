@@ -108,20 +108,20 @@ const FloatingCard = ({ children, delay = 0 }: { children: React.ReactNode, dela
   return (
     <motion.div
       initial={{ opacity: 0, y: 60, scale: 0.8 }}
-      animate={{ 
-        opacity: 1, 
-        y: 0, 
+      animate={{
+        opacity: 1,
+        y: 0,
         scale: 1,
-        transition: { 
-          duration: 0.8, 
+        transition: {
+          duration: 0.8,
           delay,
           ease: [0.16, 1, 0.3, 1],
           type: "spring",
           stiffness: 100
         }
       }}
-      whileHover={{ 
-        y: -8, 
+      whileHover={{
+        y: -8,
         scale: 1.02,
         transition: { duration: 0.2 }
       }}
@@ -154,7 +154,7 @@ export function MutualFunds() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <motion.div 
+      <motion.div
         className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -164,7 +164,7 @@ export function MutualFunds() {
           <h1 className="text-2xl">Mutual Funds & Investments</h1>
           <p className="text-muted-foreground">Track and manage your investment portfolio</p>
         </div>
-        
+
         <Dialog open={isInvestDialogOpen} onOpenChange={setIsInvestDialogOpen}>
           <DialogTrigger asChild>
             <motion.div
@@ -228,7 +228,7 @@ export function MutualFunds() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-cyan-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(59 130 246 / 0.1), rgb(6 182 212 / 0.1))",
                   "linear-gradient(to bottom right, rgb(6 182 212 / 0.1), rgb(59 130 246 / 0.1))"
@@ -253,7 +253,7 @@ export function MutualFunds() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-green-500/10 to-emerald-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(34 197 94 / 0.1), rgb(16 185 129 / 0.1))",
                   "linear-gradient(to bottom right, rgb(16 185 129 / 0.1), rgb(34 197 94 / 0.1))"
@@ -283,7 +283,7 @@ export function MutualFunds() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-pink-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(168 85 247 / 0.1), rgb(236 72 153 / 0.1))",
                   "linear-gradient(to bottom right, rgb(236 72 153 / 0.1), rgb(168 85 247 / 0.1))"
@@ -308,7 +308,7 @@ export function MutualFunds() {
           <Card className="relative overflow-hidden">
             <motion.div
               className="absolute inset-0 bg-gradient-to-br from-orange-500/10 to-red-500/10"
-              animate={{ 
+              animate={{
                 background: [
                   "linear-gradient(to bottom right, rgb(249 115 22 / 0.1), rgb(239 68 68 / 0.1))",
                   "linear-gradient(to bottom right, rgb(239 68 68 / 0.1), rgb(249 115 22 / 0.1))"
@@ -474,7 +474,7 @@ export function MutualFunds() {
                     {/* Current Value */}
                     <div className="text-center">
                       <p className="text-sm text-muted-foreground">Current Value</p>
-                      <motion.p 
+                      <motion.p
                         className="text-lg"
                         whileHover={{ scale: 1.05 }}
                       >

@@ -7,11 +7,11 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@comp
 import { Badge } from "@components/ui/badge";
 import { ImageWithFallback } from "@components/common/ImageWithFallback";
 import { SimpleThemeToggle } from "@components/common/ThemeToggle";
-import { 
-  BarChart3, 
-  Wallet, 
-  Target, 
-  TrendingUp, 
+import {
+  BarChart3,
+  Wallet,
+  Target,
+  TrendingUp,
   Shield,
   Sparkles,
   Zap,
@@ -43,8 +43,8 @@ const AnimatedText = ({ children, className = "", delay = 0 }: { children: React
       initial="hidden"
       variants={{
         hidden: { opacity: 0, y: 50 },
-        visible: { 
-          opacity: 1, 
+        visible: {
+          opacity: 1,
           y: 0,
           transition: { duration: 0.6, delay, ease: "easeOut" }
         }
@@ -64,20 +64,20 @@ const FloatingCard = ({ children, delay = 0 }: { children: React.ReactNode, dela
     <motion.div
       ref={ref}
       initial={{ opacity: 0, y: 60, scale: 0.8 }}
-      animate={inView ? { 
-        opacity: 1, 
-        y: 0, 
+      animate={inView ? {
+        opacity: 1,
+        y: 0,
         scale: 1,
-        transition: { 
-          duration: 0.8, 
+        transition: {
+          duration: 0.8,
           delay,
           ease: [0.16, 1, 0.3, 1],
           type: "spring",
           stiffness: 100
         }
       } : {}}
-      whileHover={{ 
-        y: -8, 
+      whileHover={{
+        y: -8,
         scale: 1.02,
         transition: { duration: 0.2 }
       }}
@@ -119,7 +119,7 @@ export function LandingPage() {
     target: heroRef,
     offset: ["start start", "end start"]
   });
-  
+
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
   const heroOpacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
 
@@ -181,7 +181,7 @@ export function LandingPage() {
       rating: 5
     },
     {
-      name: "Marcus Williams", 
+      name: "Marcus Williams",
       role: "Software Engineer",
       company: "Google",
       image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
@@ -190,7 +190,7 @@ export function LandingPage() {
     },
     {
       name: "Lisa Rodriguez",
-      role: "Financial Advisor", 
+      role: "Financial Advisor",
       company: "Goldman Sachs",
       image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
       content: "I recommend FinanceTracker to all my clients. It's professional-grade financial management.",
@@ -208,7 +208,7 @@ export function LandingPage() {
   return (
     <div className="min-h-screen bg-background overflow-hidden transition-colors duration-300">
       {/* Animated background gradient */}
-      <motion.div 
+      <motion.div
         className="fixed inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5 transition-colors duration-500"
         animate={{
           background: [
@@ -218,7 +218,7 @@ export function LandingPage() {
         }}
         transition={{ duration: 8, repeat: Infinity, repeatType: "reverse" }}
       />
-      
+
       {/* Floating particles */}
       <div className="fixed inset-0 pointer-events-none">
         {[...Array(20)].map((_, i) => (
@@ -245,14 +245,14 @@ export function LandingPage() {
       </div>
 
       {/* Navigation */}
-      <motion.header 
+      <motion.header
         className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50 transition-colors duration-300"
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-          <motion.div 
+          <motion.div
             className="flex items-center space-x-2"
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 300 }}
@@ -265,7 +265,7 @@ export function LandingPage() {
             </motion.div>
             <span className="text-xl">FinanceTracker</span>
           </motion.div>
-          
+
           <div className="flex items-center space-x-4">
             <Button variant="ghost" asChild className="hidden sm:inline-flex">
               <Link to="/auth/login">Sign in</Link>
@@ -316,7 +316,7 @@ export function LandingPage() {
             </Badge>
           </motion.div>
 
-          <motion.h1 
+          <motion.h1
             className="text-5xl md:text-7xl lg:text-8xl mb-8 bg-gradient-to-r from-primary via-primary/80 to-primary bg-clip-text text-transparent leading-tight"
             initial={{ opacity: 0, y: 100 }}
             animate={{ opacity: 1, y: 0 }}
@@ -325,8 +325,8 @@ export function LandingPage() {
             Master Your
             <br />
             <motion.span
-              animate={{ 
-                backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"] 
+              animate={{
+                backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"]
               }}
               transition={{ duration: 3, repeat: Infinity }}
               className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent bg-300%"
@@ -335,17 +335,17 @@ export function LandingPage() {
             </motion.span>
           </motion.h1>
 
-          <motion.p 
+          <motion.p
             className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-3xl mx-auto leading-relaxed"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            The most advanced finance tracker with AI insights, smart budgeting, and bank-grade security. 
+            The most advanced finance tracker with AI insights, smart budgeting, and bank-grade security.
             Turn your financial chaos into clarity.
           </motion.p>
 
-          <motion.div 
+          <motion.div
             className="flex flex-col sm:flex-row gap-4 justify-center mb-16"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -355,9 +355,9 @@ export function LandingPage() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <Button 
-                size="lg" 
-                onClick={handleGetStarted} 
+              <Button
+                size="lg"
+                onClick={handleGetStarted}
                 className="text-lg px-8 py-6 relative overflow-hidden group"
               >
                 <motion.div
@@ -370,7 +370,7 @@ export function LandingPage() {
                 </span>
               </Button>
             </motion.div>
-            
+
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -424,7 +424,7 @@ export function LandingPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {stats.map((stat, index) => (
               <AnimatedText key={index} delay={index * 0.1}>
-                <motion.div 
+                <motion.div
                   className="text-center"
                   whileHover={{ scale: 1.05 }}
                   transition={{ type: "spring", stiffness: 300 }}
@@ -455,11 +455,11 @@ export function LandingPage() {
               Everything You Need
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Powerful features designed to give you complete control over your financial life, 
+              Powerful features designed to give you complete control over your financial life,
               backed by cutting-edge AI and security.
             </p>
           </AnimatedText>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature, index) => (
               <FloatingCard key={index} delay={index * 0.1}>
@@ -468,11 +468,11 @@ export function LandingPage() {
                     className={`absolute inset-0 bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
                   />
                   <CardHeader className="text-center relative z-10">
-                    <motion.div 
+                    <motion.div
                       className="mx-auto mb-6 p-4 bg-primary/10 rounded-full w-fit relative overflow-hidden"
-                      whileHover={{ 
+                      whileHover={{
                         rotate: [0, -10, 10, -10, 0],
-                        scale: 1.1 
+                        scale: 1.1
                       }}
                       transition={{ duration: 0.5 }}
                     >
@@ -514,12 +514,12 @@ export function LandingPage() {
                     <span className="text-primary">on the go</span>
                   </h3>
                   <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                    Native mobile apps with offline sync, biometric authentication, and instant notifications. 
+                    Native mobile apps with offline sync, biometric authentication, and instant notifications.
                     Your financial data is always at your fingertips, secure and up-to-date.
                   </p>
                   <div className="space-y-4">
                     {["Offline transaction sync", "Biometric security", "Real-time notifications", "Cross-platform sync"].map((feature, index) => (
-                      <motion.div 
+                      <motion.div
                         key={index}
                         className="flex items-center space-x-3"
                         initial={{ opacity: 0, x: -20 }}
@@ -534,7 +534,7 @@ export function LandingPage() {
                   </div>
                 </div>
               </AnimatedText>
-              
+
               <motion.div
                 initial={{ opacity: 0, x: 100 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -630,7 +630,7 @@ export function LandingPage() {
           }}
           transition={{ duration: 10, repeat: Infinity }}
         />
-        
+
         <div className="container mx-auto px-4 text-center relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 50 }}
@@ -648,9 +648,9 @@ export function LandingPage() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <Button 
-                size="lg" 
-                variant="secondary" 
+              <Button
+                size="lg"
+                variant="secondary"
                 onClick={handleGetStarted}
                 className="text-lg px-12 py-6 bg-white text-black hover:bg-gray-100"
               >
@@ -673,7 +673,7 @@ export function LandingPage() {
         <div className="container mx-auto px-4">
           <AnimatedText>
             <div className="text-center">
-              <motion.div 
+              <motion.div
                 className="flex items-center justify-center space-x-2 mb-6"
                 whileHover={{ scale: 1.05 }}
               >

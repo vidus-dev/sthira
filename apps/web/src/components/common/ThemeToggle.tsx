@@ -139,7 +139,7 @@ export function SimpleThemeToggle() {
             <Icon className="h-4 w-4" />
           </motion.div>
         </AnimatePresence>
-        
+
         {/* Animated background */}
         <motion.div
           className="absolute inset-0 rounded-full"
@@ -149,7 +149,7 @@ export function SimpleThemeToggle() {
           transition={{ duration: 0.3 }}
           style={{ opacity: 0.1 }}
         />
-        
+
         <span className="sr-only">Toggle theme</span>
       </Button>
     </motion.div>

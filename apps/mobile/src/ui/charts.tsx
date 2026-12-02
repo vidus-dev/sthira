@@ -351,4 +351,3 @@ export function MiniRing({ fraction, size = 22 }: { fraction: number; size?: num
     </Svg>
   );
 }
-
