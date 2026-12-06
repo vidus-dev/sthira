@@ -1,0 +1,2 @@
+# _KEY_ALPHABET is the character set for recovery keys, not a secret.
+551e5ed1a4ad093580f57ab9b4bc329c81319deb:apps/api/app/services/auth_service.py:generic-api-key:68
