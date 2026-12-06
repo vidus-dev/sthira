@@ -36,8 +36,8 @@ logs, or screenshots. Use synthetic data.
 
 ## Security practices in this repo
 
-- **Static analysis** — CodeQL scans Python and JavaScript/TypeScript on every
-  push/PR and weekly.
+- **Static analysis** — CodeQL scans Python and JavaScript/TypeScript when run by
+  hand from the Actions tab.
 - **Dependency updates** — Dependabot proposes patches for known-vulnerable deps.
 - **Secret hygiene** — `SECRET_KEY` must be strong (≥32 chars, non-placeholder)
   in staging/production, enforced at startup.

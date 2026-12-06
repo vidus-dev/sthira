@@ -1,10 +1,8 @@
 name: Security
 
-# Manual-only, plus a weekly scheduled scan. Not triggered on push/PR.
+# Manual only (Actions → Security → Run workflow). No schedule, not triggered on push/PR.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "31 4 * * 1"
 
 permissions:
   contents: read

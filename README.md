@@ -156,8 +156,8 @@ with `gh workflow run`:
 
 - **CI** — web lint/test/build, mobile typecheck, API ruff + pytest (Postgres
   service, coverage floor), Docker build, and Playwright E2E.
-- **CodeQL** — static security analysis for Python and JS/TS (manual + weekly).
-- **Security** — gitleaks, Trivy, and SBOM generation (manual + weekly).
+- **CodeQL** — static security analysis for Python and JS/TS (manual).
+- **Security** — gitleaks, Trivy, and SBOM generation (manual).
 - **Release** — on `v*.*.*` tags, publishes API and web images to GHCR with SBOM.
 
 ## Documentation

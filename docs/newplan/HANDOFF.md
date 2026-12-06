@@ -610,10 +610,11 @@ What's in it:
   checks on resume (every 15 min at most).
 - **Bottom sheets fit above the keyboard** (owner's bug report: the plan-item sheet slid
   under the status bar). `Sheet` measures the keyboard's top edge and limits its height.
-- **Nightly backup** `.github/workflows/backup.yml`: pg_dump → gpg (AES256) → 30-day
-  private artifact. Needs secrets `BACKUP_DATABASE_URL` (libpq form, `sslmode=require`)
-  and `BACKUP_PASSPHRASE`. Scheduled workflows only run from the default branch, so it
-  starts once merged to `main` (can be run by hand before that).
+- **DB backup** `.github/workflows/backup.yml`: pg_dump → gpg (AES256) → 30-day
+  artifact. Needs secrets `BACKUP_DATABASE_URL` (libpq form, `sslmode=require`)
+  and `BACKUP_PASSPHRASE`. Manual only since 6 Dec 2026: the owner removed the nightly
+  timer (and the weekly CodeQL/Security timers). The repo is public, so its artifacts
+  can be downloaded by signed-in GitHub users; the passphrase is the protection.
 - `app.json` version **1.1.0** (new runtime → old APKs stop getting OTA updates, which is
   right: they lack the native modules), permissions `READ_SMS` + `POST_NOTIFICATIONS`,
   notification icon `assets/notification-icon.png`; `eas.json` preview `autoIncrement`.

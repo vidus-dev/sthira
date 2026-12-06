@@ -1,4 +1,6 @@
-# Nightly encrypted backup of the production database (Neon) as a private workflow artifact.
+# Encrypted backup of the production database (Neon) as a workflow artifact. Manual only
+# (Actions → Database backup → Run workflow), no schedule. The repo is public, so signed-in
+# GitHub users can download its artifacts: the passphrase is what protects the dump.
 #
 # Needs two repository secrets (Settings → Secrets and variables → Actions):
 #   BACKUP_DATABASE_URL  Neon connection string in libpq form:
@@ -12,8 +14,6 @@
 name: Database backup
 
 on:
-  schedule:
-    - cron: "30 20 * * *" # 02:00 India time
   workflow_dispatch:
 
 permissions:
